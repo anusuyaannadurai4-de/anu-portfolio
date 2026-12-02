@@ -156,21 +156,12 @@ function App() {
 
         {/* PROFILE AREA */}
         <div className="hero-image-area">
-
-          <div className="profile-card">
-
-            {/* YOUR PHOTO */}
-            <img
-              src="/profile.jpg"
-              alt="Anusuya A."
-              className="profile-image"
-            />
-
-          </div>
-
-          
-
-         </div>
+          <img
+            src="/profile.jpg"
+            alt="Anusuya A"
+            className="profile-image"
+          />
+        </div>
 
       </section>
 
