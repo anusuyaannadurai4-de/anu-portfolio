@@ -410,103 +410,26 @@ textarea {
 /* ================= PROFILE ================= */
 
 .hero-image-area {
-  position: relative;
-  height: 550px;
-
-  display: grid;
-  place-items: center;
-}
-
-.profile-card {
-  width: 330px;
-  height: 330px;
-  position: relative;
-  display: grid;
-  place-items: center;
-  border: 1px solid #263846;
-  border-radius: 50%;
-  background: #080f15;
-  overflow: hidden;
-}
-
-.profile-card::before {
-  content: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 330px;
+  height: auto;
 }
 
 .profile-image {
-  width: 100%;
-  height: 100%;
+  width: 330px;
+  height: 330px;
   display: block;
+  border: none;
+  outline: none;
   border-radius: 50%;
   object-fit: cover;
   object-position: center top;
-}
-
-.profile-glow,
-.orbit {
-  display: none;
-}
-
-/* FLOATING CARDS */
-
-.floating-card {
-  position: absolute;
-
-  padding: 15px 20px;
-
-  background: rgba(5, 13, 19, 0.85);
-  backdrop-filter: blur(15px);
-
-  border: 1px solid rgba(0, 200, 255, 0.3);
-
-  border-radius: 12px;
-
-  box-shadow:
-    0 10px 35px rgba(0, 0, 0, 0.35);
-
-  animation: floatCard 4s infinite ease-in-out;
-}
-
-.floating-card span,
-.floating-card small {
-  display: block;
-  color: #667785;
-  font-size: 9px;
-}
-
-.floating-card strong {
-  display: inline-block;
-  margin-top: 4px;
-  color: #00c8ff;
-  font-size: 21px;
-}
-
-.card-one {
-  top: 65px;
-  right: 0;
-}
-
-.card-two {
-  bottom: 70px;
-  left: 0;
-  animation-delay: 1s;
-}
-
-.card-three {
-  right: 20px;
-  bottom: 5px;
-  animation-delay: 2s;
-}
-
-@keyframes floatCard {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-12px);
-  }
+  box-shadow: none;
+  background: transparent;
+  animation: none;
+  transition: none;
 }
 
 /* ================= ABOUT ================= */
@@ -699,6 +622,9 @@ textarea {
 .project-card {
   min-height: 390px;
 
+  display: flex;
+  flex-direction: column;
+
   position: relative;
 
   padding: 30px;
@@ -792,18 +718,14 @@ textarea {
 }
 
 .project-bottom {
-  position: absolute;
-
-  bottom: 25px;
-
-  left: 30px;
-  right: 30px;
+  position: static;
 
   display: flex;
-
   align-items: center;
-
   gap: 15px;
+
+  margin-top: auto;
+  padding-top: 25px;
 }
 
 .project-bottom span {
@@ -1158,7 +1080,8 @@ footer p {
   }
 
   .hero-image-area {
-    height: 520px;
+    min-height: 330px;
+    height: auto;
   }
 
   .about-layout {
@@ -1212,24 +1135,9 @@ footer p {
     font-size: 13px;
   }
 
-  .profile-card {
+  .profile-image {
     width: 260px;
     height: 260px;
-  }
-
-  .card-one {
-    right: 0;
-    top: 65px;
-  }
-
-  .card-two {
-    left: 0;
-    bottom: 80px;
-  }
-
-  .card-three {
-    right: 0;
-    bottom: 15px;
   }
 
   .skills-container {
