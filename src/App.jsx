@@ -168,26 +168,9 @@ function App() {
 
           </div>
 
-          {/* CGPA CARD */}
-          <div className="floating-card card-one">
-            <span>CGPA</span>
-            <strong>8.7</strong>
-            <small>/ 10</small>
-          </div>
+          
 
-          {/* FOCUS CARD */}
-          <div className="floating-card card-two">
-            <span>FOCUS</span>
-            <strong>AI + Web</strong>
-          </div>
-
-          {/* STATUS CARD */}
-          <div className="floating-card card-three">
-            <span>STATUS</span>
-            <strong>Learning</strong>
-          </div>
-
-        </div>
+         </div>
 
       </section>
 
