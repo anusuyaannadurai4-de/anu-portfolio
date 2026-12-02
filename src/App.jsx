@@ -63,20 +63,6 @@ function App() {
 
       {/* BACKGROUND */}
       <div className="background-grid"></div>
-      <div className="particles">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-
-      <div className="glow glow-one"></div>
-      <div className="glow glow-two"></div>
-
       {/* NAVBAR */}
       <header className="navbar">
 
@@ -110,7 +96,7 @@ function App() {
           </div>
 
           <h1>
-            Anusuya <span>A.</span>
+            Anusuya <span>A</span>
           </h1>
 
           <h2>
@@ -149,7 +135,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              GH
+              GitHub
             </a>
 
             <a
@@ -157,7 +143,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              in
+              Linkedin
             </a>
 
             <a href="#contact">
@@ -171,13 +157,7 @@ function App() {
         {/* PROFILE AREA */}
         <div className="hero-image-area">
 
-          <div className="orbit orbit-one"></div>
-          <div className="orbit orbit-two"></div>
-          <div className="orbit orbit-three"></div>
-
           <div className="profile-card">
-
-            <div className="profile-glow"></div>
 
             {/* YOUR PHOTO */}
             <img
@@ -475,35 +455,34 @@ function App() {
           </div>
 
           <div className="education-info">
-
-            <span>
-              COMPUTER SCIENCE & ENGINEERING
-            </span>
-
-            <h3>
-              Dhaanish Ahmed Institute of Technology
-            </h3>
-
-            <p>
-              Coimbatore, Tamil Nadu
-            </p>
-
+            <span>COMPUTER SCIENCE & ENGINEERING</span>
+            <h3>Dhaanish Ahmed Institute of Technology</h3>
+            <p>Coimbatore, Tamil Nadu</p>
           </div>
 
           <div className="education-cgpa">
+            <small>CGPA</small>
+            <strong>8.7</strong>
+            <span>/10</span>
+          </div>
 
-            <small>
-              CGPA
-            </small>
+        </div>
 
-            <strong>
-              8.7
-            </strong>
+        <div className="education-card">
 
-            <span>
-              /10
-            </span>
+          <div className="education-year">
+            12th
+          </div>
 
+          <div className="education-info">
+            <span>HIGHER SECONDARY EDUCATION</span>
+            <h3>Government Higher Secondary School</h3>
+            <p>Thungapuram, Perambalur, Tamil Nadu</p>
+          </div>
+
+          <div className="education-cgpa">
+            <small>12th MARK</small>
+            <strong>76%</strong>
           </div>
 
         </div>
